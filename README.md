@@ -30,7 +30,7 @@ It piggybacks on [OpenLLMetry](https://github.com/traceloop/openllmetry) (or any
 > dependency, no `node-gyp`, no build step.
 
 ```bash
-git clone <this-repo> && cd llm-monitor
+git clone https://github.com/arbazpathan91/llm-monitor.git && cd llm-monitor
 npm install
 node server.js          # terminal 1 — listens on :4318
 node gen.js --stream    # terminal 2 — fakes live LLM spans across a few apps

@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "description": "Local OTLP receiver + live cost dashboard for your app's LLM usage. Piggybacks OpenLLMetry.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arbazpathan91/llm-monitor.git"
+  },
   "bin": {
     "llm-monitor": "server.js"
   },
