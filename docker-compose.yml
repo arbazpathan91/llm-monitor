@@ -1,0 +1,17 @@
+services:
+  monitor:
+    build: .
+    ports:
+      - "4318:4318"
+    volumes:
+      - monitor-data:/data
+    restart: unless-stopped
+
+volumes:
+  monitor-data:
+
+# Want the same "watch it tick up" demo as the local Quick Start, without a
+# real app? Run the fake-span generator INSIDE the running monitor container
+# (so it talks to its own localhost, not a separate container's):
+#
+#   docker compose exec monitor node gen.js --stream

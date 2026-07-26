@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LLM Monitor — live cost dashboard</title>
+  <link rel="stylesheet" href="/dashboard.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>📡 LLM Monitor</h1>
+        <p class="sub">Live cost of your app's AI calls · via OpenLLMetry → OTLP</p>
+      </div>
+      <div class="live"><span class="dot"></span> <span id="conn">connecting…</span></div>
+    </header>
+
+    <section class="tiles">
+      <div class="tile hero">
+        <span class="k">spend today</span>
+        <span class="v" id="today">$0.00</span>
+      </div>
+      <div class="tile"><span class="k">this month</span><span class="v" id="month">$0.00</span></div>
+      <div class="tile"><span class="k">requests</span><span class="v" id="reqs">0</span></div>
+      <div class="tile"><span class="k">tokens in / out</span><span class="v" id="tokens">0 / 0</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Cost by model</h2>
+        <div id="byModel" class="bars"></div>
+      </div>
+      <div class="panel">
+        <h2>Cost by app / service</h2>
+        <div id="byService" class="bars"></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Live requests</h2>
+        <div id="feed" class="feed"></div>
+      </div>
+      <div class="panel receipt-panel">
+        <h2>Monthly app receipt</h2>
+        <canvas id="receipt"></canvas>
+        <p class="hint">Share your app's monthly AI bill 🧾</p>
+      </div>
+    </section>
+
+    <footer>Local only — nothing leaves your machine · point OpenLLMetry at <code>http://localhost:4318</code></footer>
+  </div>
+
+  <script src="/receipt.js"></script>
+  <script src="/dashboard.js"></script>
+</body>
+</html>

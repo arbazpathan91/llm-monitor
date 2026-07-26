@@ -1,0 +1,39 @@
+{
+  "name": "llm-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local OTLP receiver + live cost dashboard for your app's LLM usage. Piggybacks OpenLLMetry.",
+  "bin": {
+    "llm-monitor": "server.js"
+  },
+  "files": [
+    "server.js",
+    "db.js",
+    "pricing.js",
+    "gen.js",
+    "otlp.proto",
+    "public"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node gen.js --stream"
+  },
+  "keywords": [
+    "llm",
+    "observability",
+    "cost",
+    "opentelemetry",
+    "openllmetry",
+    "otlp",
+    "gemini",
+    "openai",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "protobufjs": "^8.7.1"
+  }
+}

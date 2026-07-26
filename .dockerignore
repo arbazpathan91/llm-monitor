@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+monitor.db
+events.jsonl
+.git
+.gitignore
+.claude
+README.md
+LICENSE
